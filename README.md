@@ -8,7 +8,7 @@ A full-stack, real-time Q&A and polling platform. Users can sign up, create or j
 - Database (MySQL 8): schema managed by JPA; optional SQL seed hook
 - Docker Compose: one command to run the whole stack
 
-## Quick links
+## Quick links(not deployed ,so localhost link to follow)
 - Java API base: http://localhost:8081
 - Socket.IO base: http://localhost:3000
 - Frontend: http://localhost:5173
